@@ -10,6 +10,8 @@ Image, Name  | Demographics                                   |   Psychographics
 
 ## User Story / Epic
 
+![Bikeguard Beispiel](https://github.com/dhbw-de/bikeguard/issues/8)
+
 
 A a **[type of user]**, I want **[goal]**, so I **[some reason]**
 
