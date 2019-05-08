@@ -1,4 +1,4 @@
-## Why How What
+## Golden Circle
 
 *  **Why?** : Warum gibt es unser Unternehmen, unser Produkt? Was ist unsere Vision, warum braucht uns die Welt, was können wir verändern, wo ist unser Antrieb?
 * **How?** : Wie erreichen wir das? Wie unterscheiden wir uns von allen anderen? Was sind unsere Stärken, unsere Werte?
