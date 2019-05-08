@@ -17,7 +17,8 @@ Image, Name  | Demographics                                   |   Psychographics
 </tr>
 <tr>
 <td>
- <img src="https://images.pexels.com/photos/769772/pexels-photo-769772.jpeg?auto=compress&cs=tinysrgb&h=350"/>
+
+ <img src="https://images.pexels.com/photos/1374545/pexels-photo-1374545.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=350"/>
 </td>
 <td></td>
 <td></td>
