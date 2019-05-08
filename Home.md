@@ -4,8 +4,9 @@ Welcome to the allgemeine-infos wiki!
 * **How?** : Wie erreichen wir das? Wie unterscheiden wir uns von allen anderen?
 * **What?** : Und was sind unsere Produkte?
 
-Beispiel Vision:
+Beispiel Steckbrief:
 > Wir stellen den Status Quo in Frage und denken anders (=Why). Unsere Produkte überzeugen durch intuitive Benutzerführung und überragendes Design (=How). Wir produzieren Computer (=What). 
+
 
 Überschneidung mit Vision, Mission, Strategie:
 
