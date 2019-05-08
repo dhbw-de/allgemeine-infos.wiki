@@ -3,9 +3,9 @@
 ## Persona
 
 
-Image, Name  | Demographics                                   |   Psychographics    | Need/Goal
--------------|------------------------------------------------|---------------------|----------------------
-![photo][photo1] , Name  | Age, Location, Occupation, Income, Experience, Web Behavior  | Attitude, Values, Fears | Need, Goal
+Image, Name               | Demographics                                   |   Psychographics    | Need/Goal
+--------------------------|------------------------------------------------|---------------------|--------------------
+![photo][photo1] , Name   | Age, Location, Occupation, Income, Experience, Web Behavior  | Attitude, Values, Fears | Need, Goal
 
 
 [photo1]: https://images.pexels.com/photos/769772/pexels-photo-769772.jpeg?auto=compress&cs=tinysrgb&h=350
