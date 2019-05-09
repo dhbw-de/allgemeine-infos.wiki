@@ -7,4 +7,4 @@ Zeit          | Thema
 9:45 - 10:15  | Projekt-Whitepaper / Steckbrief
 10:15 - 11:00 | Personas
 11:00 - 11:45  | User Stories
-11:45 - 12:15  | Ergebnisse, Prios
+11:45 - 12:15  | Ergebnisse, Links (Templates)
