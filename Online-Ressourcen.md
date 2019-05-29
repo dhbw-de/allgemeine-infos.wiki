@@ -13,6 +13,8 @@ https://imageresize.org/
 
 https://www.yworks.com/yed-live/
 
+https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/mgaerber/1b76a9f21f2a1dfd40e9ad608ef78ff6/raw/Untitled Document
+
 ## Markdown / Github Pages
 
 https://jekyllthemes.io/free
